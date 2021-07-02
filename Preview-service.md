@@ -49,3 +49,10 @@ The second version is almost the same as the first one, but adds a workqueue to 
 The workqueue is here to buffer incoming requests, and since the process is async, queueing a task into the queue will sends back a process id which is 'trackable'.
 
 The workqueue implementation can be more or less smart: it can be in 'maison' (not so easy to implement), can use tools such as RxJS, NodeJS queue systems like [Bull](https://github.com/OptimalBits/bull), or more advanced using Apache Kafka...
+
+
+**-- Romaric Notes**
+
+I wonder if we can do a version 0.5 to make sure we can start using the node file API (with frontends) before September.
+
+We need to talk about where this is going to be. I would really like to not have an additionnal container to Twake as the strategy is to go the other way (reduce number of containers running). Why not leverage our current "micro-service" based microservice ? Of course I agree that the communication between this preview service and the outside must be done with what you describe in the wiki (pubsub / REST / json etc).
