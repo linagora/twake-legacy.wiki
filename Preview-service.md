@@ -13,7 +13,7 @@ This is the priorities: static images (jpg, png, etc), gifs (generate a static i
 
 ## Supported size
 
-Any document of more than 50mo or one chunk will not have preview.
+Any document of more than 50mo or one chunk will not have preview for the *first version*.
 
 ## Requirements
 
