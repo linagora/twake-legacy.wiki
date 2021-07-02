@@ -9,6 +9,11 @@ To be defined: A file may have several previews and each preview may be saved on
 ## Supported types
 
 Preview service should be able to generate preview as image (light and web compliant one) for most commonly used files: Images, Documents (pdf, doc, xls, ...) and potentially videos.
+This is the priorities: static images (jpg, png, etc), gifs (generate a static image from first frame), pdf, office documents, videos, vectorial image (svg)
+
+## Supported size
+
+Any document of more than 50mo or one chunk will not have preview.
 
 ## Requirements
 
